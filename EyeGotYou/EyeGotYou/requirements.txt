@@ -1,0 +1,13 @@
+fastapi==0.110.0
+uvicorn==0.29.0
+pillow==10.3.0
+gtts==2.5.1
+transformers
+torch
+python-multipart
+safetensors
+ultralytics
+torchvision
+diffusers
+accelerate
+huggingface_hub
